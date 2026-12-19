@@ -6,7 +6,7 @@
 
 ## Badges
 
-**Problem Solving — 1 Star (50/100 points)** *(50 points away from 2nd star)*
+**Problem Solving — 3 Stars (★★★, Silver Badge, 205 / 475 points)**
 
 ![HackerRank Badges](./assets/badges.png)
 
